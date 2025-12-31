@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+venv310/
+
+# Datasets
+dataset/
+
+# Training outputs
+output/
+inference/
+
+# PaddleOCR models
+*.pdparams
+*.pdopt
+*.states
+*.pdmodel
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+finetune.py
+labels_clean.txt
+RecModel/
+RAW_DIR/
+batches/
+PaddleOCR
